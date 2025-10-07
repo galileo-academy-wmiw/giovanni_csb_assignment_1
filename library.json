@@ -1,0 +1,18 @@
+[
+  {
+    "$type": "book",
+    "Title": "to mock a killing bird",
+    "Author": "john mcjohnface",
+    "ISBN": 37545872,
+    "PublicationYear": 1990,
+    "Genre": "parody"
+  },
+  {
+    "$type": "book",
+    "Title": "parry hotter and the stone of dumbs",
+    "Author": "jk terfling",
+    "ISBN": 347848254,
+    "PublicationYear": 1990,
+    "Genre": "fantasy"
+  }
+]
